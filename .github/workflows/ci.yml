@@ -1,0 +1,20 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - name: Testes, demo e gráfico
+        run: |
+          chmod +x bin/ara800
+          go vet ./...
+          go test ./... -count=1
+          ./bin/ara800 demo
+          ./bin/ara800 grafico /tmp/ara800-grafico.svg
+          diff assets/grafico.svg /tmp/ara800-grafico.svg
+          ./bin/ara800 analisar exemplo/paisagem-demo.png
+          ./bin/ara800 filtro sepia exemplo/paisagem-demo.png /tmp/ara800-sepia.png
