@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Histograma RGB da imagem de demonstração do ARA 800">
+  <rect width="820" height="460" fill="#171512"/>
+  <rect x="40" y="84" width="740" height="322" rx="10" fill="#f4ecd8"/>
+  <text x="40" y="44" font-family="Georgia, serif" font-size="27" font-weight="bold" fill="#f4ecd8">ARA 800 · Estúdio de Imagens</text>
+  <text x="40" y="70" font-family="Georgia, serif" font-size="16" fill="#cbbfa3">Histograma RGB da paisagem procedural da demo (320×240) — 32 faixas por canal</text>
+  <line x1="64" y1="392.0" x2="784" y2="392.0" stroke="#d8cbae" stroke-width="1"/>
+  <text x="56" y="396.0" text-anchor="end" font-family="monospace" font-size="11" fill="#6b5f45">0</text>
+  <line x1="64" y1="320.0" x2="784" y2="320.0" stroke="#d8cbae" stroke-width="1"/>
+  <text x="56" y="324.0" text-anchor="end" font-family="monospace" font-size="11" fill="#6b5f45">2765</text>
+  <line x1="64" y1="248.0" x2="784" y2="248.0" stroke="#d8cbae" stroke-width="1"/>
+  <text x="56" y="252.0" text-anchor="end" font-family="monospace" font-size="11" fill="#6b5f45">5531</text>
+  <line x1="64" y1="176.0" x2="784" y2="176.0" stroke="#d8cbae" stroke-width="1"/>
+  <text x="56" y="180.0" text-anchor="end" font-family="monospace" font-size="11" fill="#6b5f45">8296</text>
+  <line x1="64" y1="104.0" x2="784" y2="104.0" stroke="#d8cbae" stroke-width="1"/>
+  <text x="56" y="108.0" text-anchor="end" font-family="monospace" font-size="11" fill="#6b5f45">11062</text>
+  <polygon points="64.0,392 75.2,392.0 97.8,390.4 120.2,351.3 142.8,320.0 165.2,268.1 187.8,245.6 210.2,155.2 232.8,314.0 255.2,251.3 277.8,360.0 300.2,367.6 322.8,373.0 345.2,367.1 367.8,361.3 390.2,350.6 412.8,341.9 435.2,338.2 457.8,334.0 480.2,332.5 502.8,336.5 525.2,339.9 547.8,343.8 570.2,350.6 592.8,358.8 615.2,365.3 637.8,305.5 660.2,276.1 682.8,296.7 705.2,302.2 727.8,369.3 750.2,377.5 772.8,308.5 784.0,392" fill="#e4572e" fill-opacity="0.38" stroke="#e4572e" stroke-width="2"/>
+  <polygon points="64.0,392 75.2,392.0 97.8,392.0 120.2,392.0 142.8,392.0 165.2,392.0 187.8,390.6 210.2,388.6 232.8,381.5 255.2,249.5 277.8,360.5 300.2,238.0 322.8,294.7 345.2,269.8 367.8,270.4 390.2,263.6 412.8,255.2 435.2,252.8 457.8,246.1 480.2,277.1 502.8,283.1 525.2,286.9 547.8,257.7 570.2,304.4 592.8,315.7 615.2,327.7 637.8,387.1 660.2,323.5 682.8,392.0 705.2,392.0 727.8,392.0 750.2,392.0 772.8,392.0 784.0,392" fill="#3f9d63" fill-opacity="0.38" stroke="#3f9d63" stroke-width="2"/>
+  <polygon points="64.0,392 75.2,392.0 97.8,392.0 120.2,392.0 142.8,392.0 165.2,392.0 187.8,392.0 210.2,392.0 232.8,392.0 255.2,273.9 277.8,170.2 300.2,214.1 322.8,104.0 345.2,268.5 367.8,266.8 390.2,202.5 412.8,301.8 435.2,193.9 457.8,213.3 480.2,256.5 502.8,284.1 525.2,376.2 547.8,380.7 570.2,379.9 592.8,386.0 615.2,392.0 637.8,392.0 660.2,392.0 682.8,392.0 705.2,392.0 727.8,392.0 750.2,392.0 772.8,392.0 784.0,392" fill="#3d6fb4" fill-opacity="0.38" stroke="#3d6fb4" stroke-width="2"/>
+  <text x="64.0" y="412" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b5f45">0</text>
+  <text x="244.7" y="412" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b5f45">64</text>
+  <text x="425.4" y="412" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b5f45">128</text>
+  <text x="606.1" y="412" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b5f45">192</text>
+  <text x="784.0" y="412" text-anchor="middle" font-family="monospace" font-size="11" fill="#6b5f45">255</text>
+  <rect x="64" y="426" width="26" height="14" fill="#e4572e"/>
+  <text x="98" y="438" font-family="Georgia, serif" font-size="14" fill="#f4ecd8">vermelho</text>
+  <rect x="214" y="426" width="26" height="14" fill="#3f9d63"/>
+  <text x="248" y="438" font-family="Georgia, serif" font-size="14" fill="#f4ecd8">verde</text>
+  <rect x="364" y="426" width="26" height="14" fill="#3d6fb4"/>
+  <text x="398" y="438" font-family="Georgia, serif" font-size="14" fill="#f4ecd8">azul</text>
+</svg>

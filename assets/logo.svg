@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Mesa de luz com tira de filme e lupa — ARA 800 Estúdio de Imagens">
+  <rect x="14" y="14" width="212" height="212" rx="22" fill="#171512"/>
+  <!-- tiras de filme -->
+  <g fill="#26211a">
+    <rect x="26" y="30" width="26" height="180" rx="4"/>
+    <rect x="188" y="30" width="26" height="180" rx="4"/>
+  </g>
+  <g fill="#0a0908">
+    <rect x="31" y="40" width="7" height="6" rx="2"/><rect x="41" y="40" width="7" height="6" rx="2"/>
+    <rect x="31" y="86" width="7" height="6" rx="2"/><rect x="41" y="86" width="7" height="6" rx="2"/>
+    <rect x="31" y="132" width="7" height="6" rx="2"/><rect x="41" y="132" width="7" height="6" rx="2"/>
+    <rect x="31" y="178" width="7" height="6" rx="2"/><rect x="41" y="178" width="7" height="6" rx="2"/>
+    <rect x="193" y="40" width="7" height="6" rx="2"/><rect x="203" y="40" width="7" height="6" rx="2"/>
+    <rect x="193" y="86" width="7" height="6" rx="2"/><rect x="203" y="86" width="7" height="6" rx="2"/>
+    <rect x="193" y="132" width="7" height="6" rx="2"/><rect x="203" y="132" width="7" height="6" rx="2"/>
+    <rect x="193" y="178" width="7" height="6" rx="2"/><rect x="203" y="178" width="7" height="6" rx="2"/>
+  </g>
+  <g>
+    <rect x="30" y="54" width="18" height="24" fill="#2a7596"/>
+    <rect x="30" y="100" width="18" height="24" fill="#d7b37b"/>
+    <rect x="30" y="146" width="18" height="24" fill="#465470"/>
+    <rect x="192" y="54" width="18" height="24" fill="#8a8a8a"/>
+    <rect x="192" y="100" width="18" height="24" fill="#b98a4e"/>
+    <rect x="192" y="146" width="18" height="24" fill="#222222"/>
+  </g>
+  <!-- tampo luminoso com a paisagem -->
+  <rect x="62" y="34" width="116" height="172" rx="8" fill="#f4ecd8"/>
+  <rect x="72" y="46" width="96" height="118" fill="#7fa8c9"/>
+  <circle cx="138" cy="82" r="15" fill="#ffd66e"/>
+  <polygon points="72,124 102,82 132,124" fill="#34405c"/>
+  <polygon points="104,124 128,94 152,124" fill="#465470"/>
+  <rect x="72" y="124" width="96" height="24" fill="#2a7596"/>
+  <rect x="72" y="148" width="96" height="16" fill="#d7b37b"/>
+  <!-- tiras de teste da paleta -->
+  <g>
+    <rect x="72" y="176" width="14" height="18" fill="#34405c"/>
+    <rect x="88" y="176" width="14" height="18" fill="#465470"/>
+    <rect x="104" y="176" width="14" height="18" fill="#2a7596"/>
+    <rect x="120" y="176" width="14" height="18" fill="#ffd66e"/>
+    <rect x="136" y="176" width="14" height="18" fill="#d7b37b"/>
+    <rect x="152" y="176" width="14" height="18" fill="#236a87"/>
+  </g>
+  <!-- lupa -->
+  <circle cx="150" cy="118" r="30" fill="rgba(255,250,230,0.28)" stroke="#3a332a" stroke-width="7"/>
+  <line x1="170" y1="140" x2="196" y2="168" stroke="#3a332a" stroke-width="11" stroke-linecap="round"/>
+</svg>
